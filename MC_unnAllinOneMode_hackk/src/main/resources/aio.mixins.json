@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "dev.unn.aio.mixin",
-  "compatibilityLevel": "JAVA_25",
-  "client": ["ContainerScreenAccessor"],
-  "injectors": { "defaultRequire": 1 }
-}
