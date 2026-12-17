@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "mc_unnallinonemode_hackk",
+  "version": "1.0.0",
+  "name": "MC_unnAllinOneMode_hackk",
+  "description": "Ore ESP, Lava Finder, Auto Refill, Durability Guard",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.unn.aio.AioClient"] },
+  "mixins": ["aio.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
